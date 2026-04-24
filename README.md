@@ -7,10 +7,10 @@
 
 Bienvenidos a **Delta Forge FJM**, una organización enfocada en la creación de soluciones tecnológicas innovadoras que impulsan el cambio y el desarrollo  digital donde  Se trabaja con amor y compromiso.
 
-##  Fundadores
-- Fabian Enrique Palacio    
-- Jaider Enrique Guisamano España
-- Marlon Correa 
+##  Fundadores  Y Rol
+- Fabian Enrique Palacio   Frontend
+- Jaider Enrique Guisamano España - Tech Lead / Git - Documentacio
+- Marlon Correa - Backend
 
 ##  Misión
 Desarrollar herramientas tecnológicas eficientes e innovadoras que contribuyan a resolver problemas reales en la sociedad.
